@@ -26,9 +26,5 @@ As an intern at **Megatronix Studio**, I was responsible for:
 * Integrating complex GSAP animations to create a "boutique agency" feel.
 * Ensuring cross-browser compatibility and smooth performance of animations.
 
-## 📸 Preview
-![image](pic/Logo.png) 
-*(You can add a screenshot of your hero section here later)*
-
 ---
 Developed by **Ammaz Hussain**
